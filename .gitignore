@@ -1,0 +1,25 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.suo
+*.cache
+*.pdb
+
+# 日志和配置
+Logs/
+*.log
+AppSettings.json
+
+# 测试数据/大文件
+*.db
+*.sqlite
+*.prj
+*.json
+*.json.gz
+
+# 其他
+*.tmp

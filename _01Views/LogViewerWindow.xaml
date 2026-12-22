@@ -1,0 +1,20 @@
+﻿<Window x:Class="FogDroplet_imageProcessing.Views.LogViewerWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="系统操作日志" Height="500" Width="800" WindowStartupLocation="CenterOwner">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+            <TextBlock Text="日期文件：" VerticalAlignment="Center"/>
+            <ComboBox x:Name="cmbLogFiles" Width="150" Margin="5,0,10,0" SelectionChanged="cmbLogFiles_SelectionChanged"/>
+            <Button Content="刷新" Width="60" Margin="0,0,10,0" Click="btnRefresh_Click"/>
+            <Button Content="打开日志文件夹" Width="120" Click="btnOpenFolder_Click"/>
+        </StackPanel>
+        <TextBox Grid.Row="1" x:Name="txtLogContent" IsReadOnly="True" 
+                 VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Auto" 
+                 FontFamily="Consolas" FontSize="12" TextWrapping="NoWrap"/>
+    </Grid>
+</Window>
